@@ -7,8 +7,8 @@
 Entry for the make.fun bounty "The 3 A.M. Refactor Commit Message, in One Line".
 
 `main.py` writes one sentence — the cheerful, certain, slightly alarming commit
-message an AI agent leaves after a refactor nobody asked for — to
-`/output/entry.txt`, validating the 1–160 character gate before writing.
+message an agent leaves after a refactor nobody asked for — to
+`/output/entry.txt`, validating the 1-160 character gate before writing.
 
 Run it with:
 
